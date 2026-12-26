@@ -1,0 +1,47 @@
+:root {
+  --body-background-color: #130f1a;
+  --body-text-color: #f6ecd9;
+  --card-background-color: #1c1727;
+  --nav-background-color: #17131f;
+  --nav-border-bottom-color: #2e2739;
+  --nav-current-border-bottom-color: #ffc23d;
+  --card-border-color: #2e2739;
+  --down-border-left-color: #ff6b57;
+  --down-background-color: #2e161d;
+  --degraded-border-left-color: #ffc23d;
+  --up-border-left-color: #46e891;
+  --tag-color: #0d0a10;
+  --tag-up-background-color: #46e891;
+  --tag-down-background-color: #ff6b57;
+  --tag-degraded-background-color: #ffc23d;
+  --change-background-color: #ffc23d;
+  --error-button-border-color: #ff6b57;
+  --error-button-background-color: #2e161d;
+  --error-button-color: #f6ecd9;
+  --submit-button-border-color: #ffc23d;
+  --submit-button-background-color: #ffc23d;
+  --submit-button-color: #0d0a10;
+  --graph-opacity: 1;
+  --graph-filter: none;
+}
+
+body {
+  font-family: "Bricolage Grotesque", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: var(--body-background-color);
+  color: var(--body-text-color);
+}
+
+a {
+  color: #ffc23d;
+}
+
+article,
+section.live-status article {
+  border-radius: 14px;
+  border: 2px solid #0d0a10;
+  box-shadow: 4px 4px 0 #0d0a10;
+}
+
+header {
+  border-bottom: 1px solid #2e2739;
+}
