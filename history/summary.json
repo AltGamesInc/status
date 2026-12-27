@@ -2,7 +2,7 @@
   {
     "name": "Alt Games Website",
     "url": "https://alternative.games",
-    "icon": "https://icons.duckduckgo.com/ip3/alternative.games.ico",
+    "icon": "https://raw.githubusercontent.com/AltGamesInc/status/master/assets/icons/website.svg",
     "slug": "alt-games-website",
     "status": "up",
     "uptime": "100.00%",
@@ -20,7 +20,7 @@
   {
     "name": "Arcade & Free Play",
     "url": "https://alternative.games/free/pixel-dash",
-    "icon": "https://icons.duckduckgo.com/ip3/alternative.games.ico",
+    "icon": "https://raw.githubusercontent.com/AltGamesInc/status/master/assets/icons/arcade.svg",
     "slug": "arcade-and-free-play",
     "status": "up",
     "uptime": "100.00%",
@@ -38,7 +38,7 @@
   {
     "name": "Game Files CDN",
     "url": "https://alternative-games-files.fly.storage.tigris.dev/",
-    "icon": "https://icons.duckduckgo.com/ip3/alternative-games-files.fly.storage.tigris.dev.ico",
+    "icon": "https://raw.githubusercontent.com/AltGamesInc/status/master/assets/icons/cdn.svg",
     "slug": "game-files-cdn",
     "status": "up",
     "uptime": "100.00%",
@@ -56,7 +56,7 @@
   {
     "name": "Developer Portal",
     "url": "https://developers.alternative.games",
-    "icon": "https://icons.duckduckgo.com/ip3/developers.alternative.games.ico",
+    "icon": "https://raw.githubusercontent.com/AltGamesInc/status/master/assets/icons/developers.svg",
     "slug": "developer-portal",
     "status": "up",
     "uptime": "100.00%",
@@ -74,7 +74,7 @@
   {
     "name": "Blog & Content API",
     "url": "https://r3at8aln.apicdn.sanity.io/v2025-02-19/data/query/production?query=count(*)",
-    "icon": "https://icons.duckduckgo.com/ip3/r3at8aln.apicdn.sanity.io.ico",
+    "icon": "https://raw.githubusercontent.com/AltGamesInc/status/master/assets/icons/blog.svg",
     "slug": "blog-and-content-api",
     "status": "up",
     "uptime": "100.00%",
