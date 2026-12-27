@@ -32,20 +32,40 @@ status-website:
   logoUrl: https://raw.githubusercontent.com/AltGamesInc/status/master/assets/logo.svg
   favicon: https://raw.githubusercontent.com/AltGamesInc/status/master/assets/logo.svg
   theme: dark
-  themeUrl: https://raw.githubusercontent.com/AltGamesInc/status/master/assets/altgames-theme.css
   links:
     - rel: stylesheet
       href: https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap
+  css: |
+    :root {
+      --body-background-color: #130f1a;
+      --body-text-color: #f6ecd9;
+      --card-background-color: #1c1727;
+      --nav-background-color: #17131f;
+      --nav-border-bottom-color: #2e2739;
+      --nav-current-border-bottom-color: #ffc23d;
+      --card-border-color: #2e2739;
+      --down-border-left-color: #ff6b57;
+      --down-background-color: #2e161d;
+      --degraded-border-left-color: #ffc23d;
+      --up-border-left-color: #46e891;
+      --tag-color: #0d0a10;
+      --tag-up-background-color: #46e891;
+      --tag-down-background-color: #ff6b57;
+      --tag-degraded-background-color: #ffc23d;
+    }
+    body {
+      font-family: "Bricolage Grotesque", system-ui, -apple-system, sans-serif;
+    }
+    a { color: #ffc23d; }
+    article {
+      border-radius: 14px;
+      border: 2px solid #0d0a10;
+      box-shadow: 4px 4px 0 #0d0a10;
+    }
   introTitle: "**Alt Games** Service Status"
   introMessage: Real-time uptime, response times, and 90-day reliability history for all customer-facing [Alt Games](https://alternative.games) services.
   navbar:
     - title: Status
       href: /
-    - title: Play Games
+    - title: alternative.games
       href: https://alternative.games
-    - title: For Parents
-      href: https://alternative.games/parents
-    - title: For Makers
-      href: https://alternative.games/makers
-    - title: Blog
-      href: https://alternative.games/blog
