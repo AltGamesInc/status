@@ -4,21 +4,26 @@ repo: status
 sites:
   - name: Alt Games Website
     url: https://alternative.games
+    icon: https://raw.githubusercontent.com/AltGamesInc/status/master/assets/icons/website.svg
     maxResponseTime: 2500
   - name: Arcade & Free Play
     url: https://alternative.games/free/pixel-dash
+    icon: https://raw.githubusercontent.com/AltGamesInc/status/master/assets/icons/arcade.svg
     maxResponseTime: 4000
   - name: Game Files CDN
     url: https://alternative-games-files.fly.storage.tigris.dev/
+    icon: https://raw.githubusercontent.com/AltGamesInc/status/master/assets/icons/cdn.svg
     expectedStatusCodes:
       - 200
       - 403
     maxResponseTime: 3000
   - name: Developer Portal
     url: https://developers.alternative.games
+    icon: https://raw.githubusercontent.com/AltGamesInc/status/master/assets/icons/developers.svg
     maxResponseTime: 2500
   - name: Blog & Content API
     url: https://r3at8aln.apicdn.sanity.io/v2025-02-19/data/query/production?query=count(*)
+    icon: https://raw.githubusercontent.com/AltGamesInc/status/master/assets/icons/blog.svg
     maxResponseTime: 3000
 
 status-website:
